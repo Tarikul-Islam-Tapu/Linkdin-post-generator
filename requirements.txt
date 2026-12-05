@@ -1,0 +1,7 @@
+langchain>=1.5
+langgraph>=1.2
+langchain-google-genai>=4.5
+langchain-groq>=1.2
+langchain-anthropic>=1.8
+python-dotenv>=1.0
+ipykernel>=6.0

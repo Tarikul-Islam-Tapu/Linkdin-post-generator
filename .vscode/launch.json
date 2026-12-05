@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "LinkedIn Agent: Demo (2 examples)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/linkedin_agent.py",
+            "args": ["--demo"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": { "PYTHONIOENCODING": "utf-8" }
+        },
+        {
+            "name": "LinkedIn Agent: Ask topic & language",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/linkedin_agent.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": { "PYTHONIOENCODING": "utf-8" }
+        }
+    ]
+}
